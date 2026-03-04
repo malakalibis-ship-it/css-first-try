@@ -1,0 +1,48 @@
+body {
+    margin: 0;
+    padding: 0;
+}
+.home
+{
+    background:linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url("header.jpeg");
+    background-size: cover;
+    text-align: center;
+    height: 100vh;
+    width: 100%;
+    position: relative;
+}
+.center
+{
+    text-align: center;
+    font-size: 20px;
+    color:white;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+h3{
+    font-size: 25px;
+    color: white;
+    font-family: 'Source Sans Pro', sans-serif;
+    padding: auto;
+}
+h1
+{
+    Font-size: 60px;
+    color: rgb(255, 49, 91);
+    font-weight: 700;
+    font-family: 'Source Sans Pro', sans-serif
+}
+h4
+{
+    font-size: 30px;
+    color: white;
+   font-weight: 200;
+}
+
+h1 , h3 ,h4{
+    margin: 10px;
+    padding: 10px;
+}
